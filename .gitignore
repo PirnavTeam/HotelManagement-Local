@@ -1,0 +1,44 @@
+# Dependencies and builds
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+**/.vite/
+
+# Visual Studio / IDE cache and user-specific files
+.vs/
+**/.vs/
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vsidx
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# .NET build and NuGet restore outputs
+**/bin/
+**/obj/
+*.pdb
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+Thumbs.db
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+server-db.json
+**/server-db.json
+
+Backend/Backups/
+
+Backend/scratch/
+
